@@ -17,3 +17,5 @@
 - [Яндекс](https://ya.ru/)
 
 - [Markdown](/Markdown.md)
+
+- [Text](/Text.md)
