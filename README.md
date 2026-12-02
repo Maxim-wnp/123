@@ -14,3 +14,4 @@
 
 Лабораторная работа
 
+- [beautyLab](/beautiLab.md)
