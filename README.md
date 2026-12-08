@@ -12,7 +12,7 @@
 
 - [Mermaid](/Mermaid.md)
 
--[git](/Git.md)
+- [git](/Git.md)
 
 Лабораторная работа
 
