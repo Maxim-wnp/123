@@ -12,6 +12,8 @@
 
 - [Mermaid](/Mermaid.md)
 
+-[git](/Git.md)
+
 Лабораторная работа
 
 - [beautyLab](/beautiLab.md)
